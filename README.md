@@ -211,3 +211,10 @@ We welcome community contributions! Please review [CONTRIBUTING.md](CONTRIBUTING
 ## License
 
 Screenify is open-source software licensed under the [MIT License](LICENSE).
+
+---
+
+## Official Website & Cogify Ecosystem
+
+- **Official Product Page:** [Screenify — Open-Source Screen Recorder & Studio Video Editor](https://cogify.me/screenify)
+- **All 22 Free Cogify Apps:** [cogify.me/products](https://cogify.me/products) · [cogify.me](https://cogify.me)
